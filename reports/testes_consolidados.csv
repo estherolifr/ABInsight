@@ -1,0 +1,4 @@
+data_analise,parceiro,periodo,grupos_testados,variante_vencedora,margem_pct_vencedor,confianca_estatistica,decisao,anomalias
+2026-06-08 22:55,Parceiro A,2011-01-01 a 2011-04-02 (92 dias),"Grupo 1, Grupo 2, Grupo 3",Grupo 1,63.4%,média,Escalar Grupo 1,nenhuma
+2026-06-08 22:55,Parceiro B,2011-05-01 a 2011-06-30 (61 dias),"Grupo 1, Grupo 2, Grupo 3",Grupo 1,63.6%,alta,Escalar Grupo 1,nenhuma
+2026-06-08 22:55,Parceiro C,2011-07-01 a 2011-08-14 (45 dias),"Grupo 1, Grupo 2",Grupo 1,28.6%,alta,Escalar Grupo 1,margem_zero

@@ -1,0 +1,91 @@
+# Ambiente Virtual
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Configuração Sensível
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Dados Sensíveis (opcional — comentar se quiser versioná-los)
+# data/
+# reports/
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.tox/
+
+# Logs
+*.log
+logs/
+
+# Relatórios Temporários (se gerados localmente)
+reports/*.html.bak
+reports/*.csv.bak
+
+# Arquivos do Sistema
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Node (se usar ferramentas JS)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Arquivos de Lock (opcional)
+# poetry.lock
+# Pipfile.lock
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+[Dd]esktop.ini
+$RECYCLE.BIN/
